@@ -45,5 +45,28 @@
     "discountKind": "up-to",
     "startsOn": "2026-11-16",
     "endsAt": "2026-12-02T04:59:00Z"
+  },
+  {
+    "id": "taskade-cyber-yearly-2026",
+    "source": "taskade",
+    "name": "Taskade yearly plans",
+    "category": "ai",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "cyber-monday",
+    "offer": "30% off the first year of a yearly plan",
+    "terms": "Taskade Genesis turns one prompt into a working app. Taskade EVE is the agent in the workspace. New subscribers only. Type CYBER on the payment page at checkout. Yearly plans qualify. Offer ends December 31, 2026, 11:59 PM Pacific.",
+    "code": "CYBER",
+    "verifiedOn": "2026-12-03",
+    "addedOn": "2026-12-03",
+    "url": "https://www.taskade.com/pricing",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://www.taskade.com/pricing"
+    },
+    "discountPercent": 30,
+    "endsAt": "2027-01-01T07:59:00Z"
   }
 ]
